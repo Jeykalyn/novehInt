@@ -1,0 +1,32 @@
+# Laravel
+/vendor
+/node_modules
+.env
+.env.backup
+.env.production
+/storage/*.key
+/public/hot
+/public/storage
+/public/build
+bootstrap/cache/*.php
+
+# React / Vite
+dist/
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+*.log
+npm-debug.log*
